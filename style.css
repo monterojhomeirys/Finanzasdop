@@ -1,0 +1,40 @@
+body {
+  background: black;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.cyber {
+  background: #0a0a0a;
+  border: 2px solid cyan;
+  box-shadow: 0 0 10px cyan, 0 0 20px purple;
+  padding: 15px;
+  text-align: center;
+}
+
+.flag {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.valor {
+  color: #00ff99;
+  text-shadow: 0 0 10px #00ff99;
+}
+
+.perfil {
+  width: 60px;
+  border-radius: 50%;
+  border: 3px solid cyan;
+  animation: latido 1.5s infinite;
+  cursor: pointer;
+}
+
+@keyframes latido {
+  50% { transform: scale(1.1); }
+}
+
+.perfil-grande {
+  width: 120px;
+  border-radius: 50%;
+}
